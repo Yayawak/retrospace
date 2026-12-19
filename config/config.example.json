@@ -1,0 +1,41 @@
+{
+  "columns": 4,
+  "panelWidth": 520,
+  "maxVisibleRows": 4,
+  "compact": false,
+  "sort": "recent",
+  "excludedApps": ["System Settings"],
+  "preferredApps": ["Code", "iTerm2", "Google Chrome"],
+  "aliases": { "Code": "VS Code", "Google Chrome": "Chrome", "Brave Browser": "Brave" },
+  "yabaiPath": null,
+  "showMinimized": true,
+  "showHidden": true,
+  "sound": true,
+  "soundVolume": 0.35,
+
+  "skhdrc": null,
+
+  "memory": {
+    "enabled": true,
+    "thresholdGB": 1.5,
+    "perAppGB": { "Docker VM": 3.0, "Google Chrome": 2.0, "Brave Browser": 2.0, "Claude": 1.5, "node": 1.5 },
+    "ignoredApps": [],
+    "checkIntervalSec": 60,
+    "cooldownMin": 15,
+    "alertOnPressure": true
+  },
+
+  "layout": {
+    "rules": [
+      { "app": "Spotify",                 "space": 1 },
+      { "app": "iTerm2|kitty",            "space": 3 },
+      { "app": "Brave Browser",           "space": 5 },
+      { "app": "Google Chrome",           "space": 6 },
+      { "app": "Code", "title": "dormitory", "space": 7 },
+      { "app": "Claude",                  "space": 8 },
+      { "app": "Code", "title": "FinGuy", "space": 9 },
+      { "app": "Codex",                   "space": 10 },
+      { "app": "Docker|Docker Desktop",   "space": "last" }
+    ]
+  }
+}
